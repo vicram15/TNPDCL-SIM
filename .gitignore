@@ -1,0 +1,7 @@
+.next/
+node_modules/
+data/tnpdcl.sqlite3
+data/tnpdcl.sqlite3-shm
+data/tnpdcl.sqlite3-wal
+scripts/__pycache__/
+.env.local
